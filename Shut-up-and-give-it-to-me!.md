@@ -1,4 +1,4 @@
-### 1. Install yapam (**pip install yapam** or [binary package](https://github.com/devalv/yapam/releases/download/v0.1.1/yapam011.deb))
+### 1. Install yapam (**pip install yapam** or [binary package](https://github.com/devalv/yapam/releases/download/v0.1.2/yapam-012.deb))
 
 ### 2. Create your ammo via yapam
 
