@@ -13,7 +13,7 @@ phantom:
   load_profile:
     load_type: rps
     schedule: line(1, 10, 1m)
-  ammofile: /var/loadtest/ammo  # path inside yandex docker container (step 4)
+  ammofile: /var/loadtest/ammo  # path inside yandex docker container (step 5)
   ammo_type: phantom
 console:
   enabled: true
@@ -23,7 +23,7 @@ uploader:
   enabled: true
   operator: <paste your username>
   package: yandextank.plugins.DataUploader
-  token_file: <path to file with tour token> (step 2)
+  token_file: <path to file with tour token> (step 3)
 ```
 
 ### 5. Run docker with Yandex Tank
